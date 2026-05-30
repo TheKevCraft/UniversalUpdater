@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UniversalUpdater.Console/UniversalUpdater.Console.csproj" />
+  <Project Path="UniversalUpdater.Core/UniversalUpdater.Core.csproj" />
+</Solution>
